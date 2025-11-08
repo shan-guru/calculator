@@ -1,0 +1,62 @@
+.calc-button {
+  background: linear-gradient(145deg, #f0f0f0, #d0d0d0);
+  border: none;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-height: 60px;
+  user-select: none;
+}
+
+.calc-button:hover {
+  background: linear-gradient(145deg, #e0e0e0, #c0c0c0);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.calc-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.calc-button.operator-btn {
+  background: linear-gradient(145deg, #ff6b6b, #ee5a6f);
+  color: white;
+}
+
+.calc-button.operator-btn:hover {
+  background: linear-gradient(145deg, #ee5a6f, #dd4a5f);
+}
+
+.calc-button.equals-btn {
+  background: linear-gradient(145deg, #4ecdc4, #44a08d);
+  color: white;
+  grid-column: span 1;
+}
+
+.calc-button.equals-btn:hover {
+  background: linear-gradient(145deg, #44a08d, #3a8f7d);
+}
+
+.calc-button.clear-btn {
+  background: linear-gradient(145deg, #ffa726, #fb8c00);
+  color: white;
+}
+
+.calc-button.clear-btn:hover {
+  background: linear-gradient(145deg, #fb8c00, #f57c00);
+}
+
+@media (max-width: 768px) {
+  .calc-button {
+    padding: 15px;
+    font-size: 1.2rem;
+    min-height: 50px;
+  }
+}
+

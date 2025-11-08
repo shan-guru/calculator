@@ -1,0 +1,35 @@
+.calculator-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.calculator-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.calculator-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.zero-btn {
+  grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+  .calculator-container {
+    flex-direction: column;
+    padding: 15px;
+  }
+}
+
